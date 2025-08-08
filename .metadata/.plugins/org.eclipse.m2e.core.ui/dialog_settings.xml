@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\ASUS\Desktop\hackathon-pro\hackathon-pro\pom.xml"/>
+			<item value="C:\Users\ASUS\Desktop\Loan-Tracker\springboot-jsp-login-app\pom.xml"/>
+			<item value="C:\Users\ASUS\Desktop\JFSD_26\HQL_CRUD"/>
+			<item value="C:\Users\ASUS\Desktop\JFSD_26"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+		<list key="ciManagementUrl">
+		</list>
+		<list key="ciManagementSystem">
+		</list>
+		<list key="issueManagementSystem">
+		</list>
+		<list key="issueManagementUrl">
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\ASUS\Desktop\hackathon-pro"/>
+			<item value="C:\Users\ASUS\Downloads\hibernate-criteria-example\hibernate-criteria-example"/>
+			<item value="C:\Users\ASUS\Downloads\Telegram Desktop\loantracker_backend"/>
+			<item value="C:\Users\ASUS\Downloads\pro\pro"/>
+			<item value="C:\Users\ASUS\Downloads\Telegram Desktop\signup (3)\signup"/>
+			<item value="C:\Users\ASUS\Downloads\Telegram Desktop\signup (3)"/>
+			<item value="C:\Users\ASUS\Loan-Tracker"/>
+			<item value="C:\Users\ASUS\Desktop\Loan-Tracker\springboot-jsp-login-app"/>
+			<item value="C:\Users\ASUS\Desktop\Loan-Tracker"/>
+			<item value="C:\Users\ASUS\Desktop\portfolio"/>
+			<item value="C:\Users\ASUS\Desktop\admin-management"/>
+			<item value="C:\Users\ASUS\Desktop\loan-tracking-system"/>
+			<item value="C:\Users\ASUS\Desktop\Testing"/>
+			<item value="C:\Users\ASUS\Desktop\loan-application-backend"/>
+			<item value="C:\Users\ASUS\Downloads\Telegram Desktop\ReactJS-Spring-Boot-CRUD-Full-Stack-App-master\ReactJS-Spring-Boot-CRUD-Full-Stack-App-master\springboot-backend"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

@@ -1,0 +1,5 @@
+package com.stech.repository;
+
+public class UserRepository {
+
+}

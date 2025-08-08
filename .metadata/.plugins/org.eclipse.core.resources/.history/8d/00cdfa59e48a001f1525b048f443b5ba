@@ -1,0 +1,22 @@
+package com.stech.service;
+
+
+import java.util.HashMap;
+import java.util.Map;
+import org.springframework.stereotype.Service;
+
+@Service
+public class signupservice {
+    
+    private Map<String, String> users = new HashMap<>();  // Simulated user storage
+
+    public boolean registerUser(String name, String password) {
+        if (users.containsKey(name)) {
+            return false;  
+        }
+        users.put(name, password);
+        return true;
+    }
+}
+
+

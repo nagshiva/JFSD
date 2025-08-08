@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;admin-management/src/main/Webapp&apos; to &apos;webapp&apos;" description="Rename resource &apos;Webapp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/Webapp" name="webapp" stamp="1729580599276" updateReferences="true"/>
+</session>
